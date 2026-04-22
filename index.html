@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DASHBOARD ANALITIK KARIR DATA SCIENTIST</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <div class="container">
+    <div class="titledash-group">
+      <div class="titledash">DASHBOARD ANALITIK KARIR DATA SCIENTIST</div>
+      <hr class="titledash-hr">
+    </div>
+    <form id="profileForm">
+      <div class="form-barispenuh">
+        <div class="form-group-row">
+          <label for="nama">Nama Anda:</label>
+          <input type="text" id="nama" name="nama" required>
+        </div>
+        <div class="form-group-row">
+          <label for="pengalaman">Pengalaman Kerja (Tahun):</label>
+          <input type="number" id="pengalaman" name="pengalaman" min="0" required>
+        </div>
+        <div class="form-group-row">
+          <label for="python">Skill Python & R (1-10):</label>
+          <input type="number" id="python" name="python" min="1" max="10" required>
+        </div>
+        <div class="form-group-row">
+          <label for="ml">Skill Machine Learning (1-10):</label>
+          <input type="number" id="ml" name="ml" min="1" max="10" required>
+        </div>
+      </div>
+      <div class="form-btn-row">
+        <button type="button" id="btnAnalisis">Jalankan Analisis & Visualisasi</button>
+      </div>
+    </form>
+
+    <div id="hasil-teks"></div>
+
+    <div class="charts-grid">
+      <div>
+        <h3>Komparasi Profil Kompetensi</h3>
+        <canvas id="radarChart"></canvas>
+      </div>
+      <div>
+        <h3>Sebaran Gaji & Pengalaman</h3>
+        <canvas id="scatterChart"></canvas>
+      </div>
+      <div>
+        <h3>Proyeksi Gaji 5 Tahun Kedepan</h3>
+        <canvas id="lineChart"></canvas>
+      </div>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
